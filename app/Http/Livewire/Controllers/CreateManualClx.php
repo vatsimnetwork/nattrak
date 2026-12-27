@@ -168,6 +168,7 @@ class CreateManualClx extends Component
             'mach' => $rclMessage->mach,
             'entry_fix' => $rclMessage->entry_fix,
             'entry_time_restriction' => null, //TODO implement
+            'cto_time' => $rclMessage->entry_time,
             'raw_entry_time_restriction' => $rclMessage->entry_time,
             'free_text' => '** RCL/CLX MANUALLY ENTERED BY ATC **',
             'datalink_authority_id' => $datalinkAuthority->id,

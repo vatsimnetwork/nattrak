@@ -319,6 +319,7 @@ class ClxMessagesController extends Controller
             'mach' => $rclMessage->mach,
             'entry_fix' => $rclMessage->entry_fix,
             'entry_time_restriction' => null,
+            'cto_time' => $rclMessage->entry_time,
             'raw_entry_time_restriction' => $rclMessage->entry_time,
             'free_text' => "** AUTO ACKNOWLEDGE **",
             'datalink_authority_id' => $datalinkAuthority->id,
